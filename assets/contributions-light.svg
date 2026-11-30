@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="450" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
 <title id="title">最近一年的 GitHub 贡献</title>
-<desc id="desc">1,815 次贡献，时间为 2025-11-30 至 2026-11-29。每个方块代表一天，高度使用平方根缩放。</desc>
+<desc id="desc">1,787 次贡献，时间为 2025-11-30 至 2026-11-30。每个方块代表一天，高度使用平方根缩放。</desc>
 <rect x="1" y="1" width="1098" height="448" rx="20" fill="#ffffff" stroke="#e8edf2"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif" fill="#1f2937">
-<text x="42" y="52" font-size="23" font-weight="600">1,815 次贡献</text>
-<text x="42" y="78" font-size="13" fill="#6b7280">2025-11-30 — 2026-11-29</text>
+<text x="42" y="52" font-size="23" font-weight="600">1,787 次贡献</text>
+<text x="42" y="78" font-size="13" fill="#6b7280">2025-11-30 — 2026-11-30</text>
 <g><title>2025-11-30: 2 次贡献</title>
 <polygon points="132.0,174.2 146.0,176.2 146.0,198.0 132.0,196.0" fill="#059669" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="146.0,176.2 156.0,170.2 156.0,192.0 146.0,198.0" fill="#34d399" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
@@ -1750,10 +1750,10 @@
 <polygon points="965.3,304.1 975.3,298.1 975.3,319.9 965.3,325.9" fill="#34d399" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="961.3,296.1 975.3,298.1 965.3,304.1 951.3,302.1" fill="#a7f3d0" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
-<g><title>2026-11-29: 1 次贡献</title>
-<polygon points="979.6,301.9 993.6,303.9 993.6,320.2 979.6,318.2" fill="#059669" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="993.6,303.9 1003.6,297.9 1003.6,314.2 993.6,320.2" fill="#34d399" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="989.6,295.9 1003.6,297.9 993.6,303.9 979.6,301.9" fill="#a7f3d0" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
+<g><title>2026-11-29: 6 次贡献</title>
+<polygon points="979.6,282.7 993.6,284.7 993.6,320.2 979.6,318.2" fill="#047857" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="993.6,284.7 1003.6,278.7 1003.6,314.2 993.6,320.2" fill="#10b981" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="989.6,276.7 1003.6,278.7 993.6,284.7 979.6,282.7" fill="#6ee7b7" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-31: 33 次贡献</title>
 <polygon points="826.1,275.2 840.1,277.2 840.1,356.4 826.1,354.4" fill="#115e59" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
@@ -1779,6 +1779,11 @@
 <polygon points="939.3,305.9 953.3,307.9 953.3,333.9 939.3,331.9" fill="#047857" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="953.3,307.9 963.3,301.9 963.3,327.9 953.3,333.9" fill="#10b981" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="949.3,299.9 963.3,301.9 953.3,307.9 939.3,305.9" fill="#6ee7b7" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
+</g>
+<g><title>2026-11-30: 0 次贡献</title>
+<polygon points="967.6,323.2 981.6,325.2 981.6,328.2 967.6,326.2" fill="#e8edf2" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="981.6,325.2 991.6,319.2 991.6,322.2 981.6,328.2" fill="#e8edf2" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="977.6,317.2 991.6,319.2 981.6,325.2 967.6,323.2" fill="#e8edf2" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-07: 34 次贡献</title>
 <polygon points="842.4,276.4 856.4,278.4 856.4,358.8 842.4,356.8" fill="#115e59" stroke="#ffffff" stroke-width="0.5" stroke-linejoin="round"/>
