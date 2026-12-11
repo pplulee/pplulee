@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="450" viewBox="0 0 1100 450" role="img" aria-labelledby="title desc">
 <title id="title">最近一年的 GitHub 贡献</title>
-<desc id="desc">1,795 次贡献，时间为 2025-12-07 至 2026-12-10。每个方块代表一天，高度使用平方根缩放。</desc>
+<desc id="desc">1,820 次贡献，时间为 2025-12-07 至 2026-12-11。每个方块代表一天，高度使用平方根缩放。</desc>
 <rect x="1" y="1" width="1098" height="448" rx="20" fill="#0d1117" stroke="#212b36"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Microsoft YaHei,sans-serif" fill="#e6edf3">
-<text x="42" y="52" font-size="23" font-weight="600">1,795 次贡献</text>
-<text x="42" y="78" font-size="13" fill="#8b949e">2025-12-07 — 2026-12-10</text>
+<text x="42" y="52" font-size="23" font-weight="600">1,820 次贡献</text>
+<text x="42" y="78" font-size="13" fill="#8b949e">2025-12-07 — 2026-12-11</text>
 <g><title>2025-12-07: 0 次贡献</title>
 <polygon points="132.0,193.0 146.0,195.0 146.0,198.0 132.0,196.0" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="146.0,195.0 156.0,189.0 156.0,192.0 146.0,198.0" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
@@ -1680,10 +1680,10 @@
 <polygon points="932.7,272.2 942.7,266.2 942.7,315.1 932.7,321.1" fill="#059669" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="928.7,264.2 942.7,266.2 932.7,272.2 918.7,270.2" fill="#34d399" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
-<g><title>2026-11-22: 4 次贡献</title>
-<polygon points="947.0,284.0 961.0,286.0 961.0,315.5 947.0,313.5" fill="#047857" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="961.0,286.0 971.0,280.0 971.0,309.5 961.0,315.5" fill="#10b981" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="957.0,278.0 971.0,280.0 961.0,286.0 947.0,284.0" fill="#6ee7b7" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<g><title>2026-11-22: 15 次贡献</title>
+<polygon points="947.0,259.1 961.0,261.1 961.0,315.5 947.0,313.5" fill="#065f46" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="961.0,261.1 971.0,255.1 971.0,309.5 961.0,315.5" fill="#059669" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="957.0,253.1 971.0,255.1 961.0,261.1 947.0,259.1" fill="#34d399" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-24: 31 次贡献</title>
 <polygon points="793.5,272.9 807.5,274.9 807.5,351.8 793.5,349.8" fill="#115e59" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
@@ -1705,20 +1705,20 @@
 <polygon points="892.4,292.0 902.4,286.0 902.4,328.8 892.4,334.8" fill="#10b981" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="888.4,284.0 902.4,286.0 892.4,292.0 878.4,290.0" fill="#6ee7b7" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
-<g><title>2026-11-17: 25 次贡献</title>
-<polygon points="906.7,257.8 920.7,259.8 920.7,329.1 906.7,327.1" fill="#065f46" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="920.7,259.8 930.7,253.8 930.7,323.1 920.7,329.1" fill="#059669" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="916.7,251.8 930.7,253.8 920.7,259.8 906.7,257.8" fill="#34d399" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<g><title>2026-11-17: 27 次贡献</title>
+<polygon points="906.7,255.2 920.7,257.2 920.7,329.1 906.7,327.1" fill="#115e59" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="920.7,257.2 930.7,251.2 930.7,323.1 920.7,329.1" fill="#0d9488" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="916.7,249.2 930.7,251.2 920.7,257.2 906.7,255.2" fill="#2dd4bf" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
-<g><title>2026-11-23: 2 次贡献</title>
-<polygon points="935.0,299.7 949.0,301.7 949.0,323.5 935.0,321.5" fill="#059669" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="949.0,301.7 959.0,295.7 959.0,317.5 949.0,323.5" fill="#34d399" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="945.0,293.7 959.0,295.7 949.0,301.7 935.0,299.7" fill="#a7f3d0" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<g><title>2026-11-23: 3 次贡献</title>
+<polygon points="935.0,295.5 949.0,297.5 949.0,323.5 935.0,321.5" fill="#047857" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="949.0,297.5 959.0,291.5 959.0,317.5 949.0,323.5" fill="#10b981" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="945.0,289.5 959.0,291.5 949.0,297.5 935.0,295.5" fill="#6ee7b7" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
-<g><title>2026-11-29: 6 次贡献</title>
-<polygon points="963.3,280.3 977.3,282.3 977.3,317.9 963.3,315.9" fill="#047857" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="977.3,282.3 987.3,276.3 987.3,311.9 977.3,317.9" fill="#10b981" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="973.3,274.3 987.3,276.3 977.3,282.3 963.3,280.3" fill="#6ee7b7" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<g><title>2026-11-29: 7 次贡献</title>
+<polygon points="963.3,277.7 977.3,279.7 977.3,317.9 963.3,315.9" fill="#047857" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="977.3,279.7 987.3,273.7 987.3,311.9 977.3,317.9" fill="#10b981" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="973.3,271.7 987.3,273.7 977.3,279.7 963.3,277.7" fill="#6ee7b7" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
 <g><title>2026-10-31: 33 次贡献</title>
 <polygon points="809.8,272.9 823.8,274.9 823.8,354.1 809.8,352.1" fill="#115e59" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
@@ -1775,10 +1775,10 @@
 <polygon points="925.0,323.2 935.0,317.2 935.0,333.5 925.0,339.5" fill="#34d399" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="921.0,315.2 935.0,317.2 925.0,323.2 911.0,321.2" fill="#a7f3d0" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
-<g><title>2026-12-01: 0 次贡献</title>
-<polygon points="939.3,328.9 953.3,330.9 953.3,333.9 939.3,331.9" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="953.3,330.9 963.3,324.9 963.3,327.9 953.3,333.9" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="949.3,322.9 963.3,324.9 953.3,330.9 939.3,328.9" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<g><title>2026-12-01: 1 次贡献</title>
+<polygon points="939.3,315.6 953.3,317.6 953.3,333.9 939.3,331.9" fill="#059669" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="953.3,317.6 963.3,311.6 963.3,327.9 953.3,333.9" fill="#34d399" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="949.3,309.6 963.3,311.6 953.3,317.6 939.3,315.6" fill="#a7f3d0" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
 <g><title>2026-12-07: 0 次贡献</title>
 <polygon points="967.6,323.2 981.6,325.2 981.6,328.2 967.6,326.2" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
@@ -1790,10 +1790,10 @@
 <polygon points="856.4,337.0 866.4,331.0 866.4,352.8 856.4,358.8" fill="#34d399" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="852.4,329.0 866.4,331.0 856.4,337.0 842.4,335.0" fill="#a7f3d0" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
-<g><title>2026-11-20: 5 次贡献</title>
-<polygon points="870.7,318.5 884.7,320.5 884.7,353.1 870.7,351.1" fill="#047857" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="884.7,320.5 894.7,314.5 894.7,347.1 884.7,353.1" fill="#10b981" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="880.7,312.5 894.7,314.5 884.7,320.5 870.7,318.5" fill="#6ee7b7" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<g><title>2026-11-20: 7 次贡献</title>
+<polygon points="870.7,313.0 884.7,315.0 884.7,353.1 870.7,351.1" fill="#047857" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="884.7,315.0 894.7,309.0 894.7,347.1 884.7,353.1" fill="#10b981" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="880.7,307.0 894.7,309.0 884.7,315.0 870.7,313.0" fill="#6ee7b7" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-26: 9 次贡献</title>
 <polygon points="899.0,302.7 913.0,304.7 913.0,347.5 899.0,345.5" fill="#047857" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
@@ -1810,10 +1810,10 @@
 <polygon points="969.6,333.2 979.6,327.2 979.6,330.2 969.6,336.2" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="965.6,325.2 979.6,327.2 969.6,333.2 955.6,331.2" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
-<g><title>2026-11-21: 5 次贡献</title>
-<polygon points="858.7,326.5 872.7,328.5 872.7,361.1 858.7,359.1" fill="#047857" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="872.7,328.5 882.7,322.5 882.7,355.1 872.7,361.1" fill="#10b981" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="868.7,320.5 882.7,322.5 872.7,328.5 858.7,326.5" fill="#6ee7b7" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<g><title>2026-11-21: 6 次贡献</title>
+<polygon points="858.7,323.6 872.7,325.6 872.7,361.1 858.7,359.1" fill="#047857" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="872.7,325.6 882.7,319.6 882.7,355.1 872.7,361.1" fill="#10b981" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="868.7,317.6 882.7,319.6 872.7,325.6 858.7,323.6" fill="#6ee7b7" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
 <g><title>2026-11-27: 1 次贡献</title>
 <polygon points="887.0,337.2 901.0,339.2 901.0,355.5 887.0,353.5" fill="#059669" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
@@ -1830,25 +1830,30 @@
 <polygon points="957.6,341.2 967.6,335.2 967.6,338.2 957.6,344.2" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="953.6,333.2 967.6,335.2 957.6,341.2 943.6,339.2" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
-<g><title>2026-11-28: 20 次贡献</title>
-<polygon points="875.0,299.2 889.0,301.2 889.0,363.5 875.0,361.5" fill="#065f46" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="889.0,301.2 899.0,295.2 899.0,357.5 889.0,363.5" fill="#059669" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="885.0,293.2 899.0,295.2 889.0,301.2 875.0,299.2" fill="#34d399" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<g><title>2026-11-28: 21 次贡献</title>
+<polygon points="875.0,297.7 889.0,299.7 889.0,363.5 875.0,361.5" fill="#065f46" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="889.0,299.7 899.0,293.7 899.0,357.5 889.0,363.5" fill="#059669" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="885.0,291.7 899.0,293.7 889.0,299.7 875.0,297.7" fill="#34d399" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
 <g><title>2026-12-04: 0 次贡献</title>
 <polygon points="903.3,352.9 917.3,354.9 917.3,357.9 903.3,355.9" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="917.3,354.9 927.3,348.9 927.3,351.9 917.3,357.9" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="913.3,346.9 927.3,348.9 917.3,354.9 903.3,352.9" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
-<g><title>2026-12-10: 2 次贡献</title>
-<polygon points="931.6,328.4 945.6,330.4 945.6,352.2 931.6,350.2" fill="#059669" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="945.6,330.4 955.6,324.4 955.6,346.2 945.6,352.2" fill="#34d399" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
-<polygon points="941.6,322.4 955.6,324.4 945.6,330.4 931.6,328.4" fill="#a7f3d0" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<g><title>2026-12-10: 5 次贡献</title>
+<polygon points="931.6,317.5 945.6,319.5 945.6,352.2 931.6,350.2" fill="#047857" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="945.6,319.5 955.6,313.5 955.6,346.2 945.6,352.2" fill="#10b981" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="941.6,311.5 955.6,313.5 945.6,319.5 931.6,317.5" fill="#6ee7b7" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
 <g><title>2026-12-05: 0 次贡献</title>
 <polygon points="891.3,360.9 905.3,362.9 905.3,365.9 891.3,363.9" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="905.3,362.9 915.3,356.9 915.3,359.9 905.3,365.9" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 <polygon points="901.3,354.9 915.3,356.9 905.3,362.9 891.3,360.9" fill="#212b36" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+</g>
+<g><title>2026-12-11: 2 次贡献</title>
+<polygon points="919.6,336.4 933.6,338.4 933.6,360.2 919.6,358.2" fill="#059669" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="933.6,338.4 943.6,332.4 943.6,354.2 933.6,360.2" fill="#34d399" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="929.6,330.4 943.6,332.4 933.6,338.4 919.6,336.4" fill="#a7f3d0" stroke="#0d1117" stroke-width="0.5" stroke-linejoin="round"/>
 </g>
 <text x="42" y="411" font-size="12" fill="#8b949e">每个方块代表一天</text>
 <text x="1058" y="411" text-anchor="end" font-size="12" fill="#8b949e">GitHub 贡献记录</text>
